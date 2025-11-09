@@ -1,0 +1,281 @@
+LogManager::startUp() - LM was started
+WorldManager::startUp() - WM was started up
+DisplayManager::startUp() - DM was started up
+InputManager::startUp() - IM was started up
+ResourceManager::startUp() - RM was started
+GameManager::startUp() - GM was started up
+LogManager::setFlush() - Flush turned on.
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Unable to load music 'no-music' from file 'sounds/music-no-exist.wav'
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'fire' in 'sounds/fire.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'nuke' in 'sounds/nuke.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'game-over' in 'sounds/game-over.wav' succesfully
+ResourceManager::loadSound - Unable to load sound 'doesntwork' from file 'sounds/idontexist.wav'
+GameManager::run() - Game loop taking longer than target time!
+GameManager::run() - Game loop taking longer than target time!
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Loaded music with label 'start-music' from file 'sounds/start-music.wav' succesfully
+ResourceManager::loadMusic - Music array full!
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Loaded sound with label 'explode' in 'sounds/explode.wav' succesfully
+ResourceManager::loadSound - Sound array full!
+ResourceManager::unloadMusic - Unloaded music with label start-music succesfully
+ResourceManager::unloadMusic - Unable to unload music no-music
+ResourceManager::unloadSound - Unloaded sound with label explode succesfully
+ResourceManager::unloadSound - Unloaded sound with label fire succesfully
+ResourceManager::unloadSound - Unloaded sound with label nuke succesfully
+ResourceManager::unloadSound - Unloaded sound with label game-over succesfully
+ResourceManager::unloadSound - Unable to unload sound doesntwork
+WorldManager::shutDown() - WM was shut down
+InputManager::shutDown() - IM was shut down
+DisplayManager::shutDown() - DM was shut down
+ResourceManager::shutDown() - RM was shut down
+LogManager::shutDown() - LM was shutdown
